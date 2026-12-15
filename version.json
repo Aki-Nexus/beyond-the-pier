@@ -1,0 +1,5 @@
+{
+  "version": "0.6.6",
+  "file": "game-0.6.6.html",
+  "notes": "Connected playtest feedback form with automatic game version and editable feedback. Existing saves remain compatible."
+}
