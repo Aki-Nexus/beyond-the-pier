@@ -1,5 +1,5 @@
 {
-  "version": "0.6.7",
-  "file": "game-0.6.7.html",
-  "notes": "Cleaner fishing HUD, relocated fairy invitation and accessible crayfish traps. Existing saves and feedback form remain compatible."
+  "version": "0.6.8",
+  "file": "game-0.6.8.html",
+  "notes": "P01: original v0.6.7 gameplay, optional Phaser 4.3.0 display-bridge test. Original renderer remains default; save format unchanged."
 }
