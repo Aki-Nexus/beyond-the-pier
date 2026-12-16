@@ -1,5 +1,5 @@
 {
-  "version": "0.6.9a",
-  "file": "game-0.6.9a.html",
-  "notes": "P04 HUD preview: compact portrait and resources, live shore minimap, circular menu shortcuts. Gameplay unchanged."
+  "version": "0.6.9b",
+  "file": "game-0.6.9b.html",
+  "notes": "P05: editable Willow Meadows map, shared collision and object registry, independent terrain layers. Same gameplay and HUD."
 }
