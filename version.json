@@ -1,5 +1,5 @@
 {
-  "version": "0.6.9c1",
-  "file": "game-0.6.9c1.html",
-  "notes": "Pixel Lab 01 player sprite: original 48-frame atlas, directional idle/walk, portrait and fishing grip alignment. P06 gameplay and world unchanged."
+  "version": "0.6.9c4",
+  "file": "game-0.6.9c4.html",
+  "notes": "Golden level-up celebration: rising pixel light, staggered title, shimmer and original short fanfare."
 }
