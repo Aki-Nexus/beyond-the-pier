@@ -1,5 +1,5 @@
 {
-  "version": "0.6.9b",
-  "file": "game-0.6.9b.html",
-  "notes": "P05: editable Willow Meadows map, shared collision and object registry, independent terrain layers. Same gameplay and HUD."
+  "version": "0.6.9c",
+  "file": "game-0.6.9c.html",
+  "notes": "P06: smooth daylight, projected shadows, pier lantern, moonlit water, fireflies, rain and drifting fog. Gameplay unchanged."
 }
