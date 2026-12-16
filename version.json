@@ -1,5 +1,5 @@
 {
-  "version": "0.6.9",
-  "file": "game-0.6.9.html",
-  "notes": "P03: walkable Willow Meadows, camera, collision, proximity interaction, fishing spot; optional native Phaser scene preview with Canvas fallback."
+  "version": "0.6.9a",
+  "file": "game-0.6.9a.html",
+  "notes": "P04 HUD preview: compact portrait and resources, live shore minimap, circular menu shortcuts. Gameplay unchanged."
 }
