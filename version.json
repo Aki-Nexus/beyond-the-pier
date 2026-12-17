@@ -1,5 +1,135 @@
 {
-  "version": "0.6.10j",
-  "file": "game-0.6.10j.html",
-  "notes": "F03: Finn teaches fish bait in A Bigger Catch. Choose a caught fish in your backpack to target four large, challenging predator species at the pier and boat schools. One bait fish is consumed per accepted cast. Check the journal for conditions. Back up saves before downgrading."
+  "version": "0.6.10l",
+  "file": "game-0.6.10l.html",
+  "notes": "UI-002: Browse the complete documented patch history from the launcher. Save and return to the main menu from the in-game settings to check for updates. No gameplay or balance changes.",
+  "history": [
+    {
+      "id": "UI-002",
+      "version": "0.6.10l",
+      "title": "Patch History & Main Menu Navigation",
+      "changes": [
+        "Browse and search documented releases in the launcher, with newest first.",
+        "Save & return to main menu from game settings. Saving must succeed before leaving; active encounters and pending activities are protected.",
+        "No gameplay, balance or save-schema changes."
+      ],
+      "summary": "UI-002: Browse the complete documented patch history from the launcher. Save and return to the main menu from the in-game settings to check for updates. No gameplay or balance changes."
+    },
+    {
+      "id": "STAT-01",
+      "version": "0.6.10k",
+      "title": "Character Stats, Survival & Hunger Feedback",
+      "changes": [
+        "Hunger, Stamina and Focus caps grow with level; level 1 Focus is 75.",
+        "Character ratings increase with each level within existing caps.",
+        "Zero Hunger causes accelerating Stamina drain, recurring speech and stomach rumble. Eating resets starvation."
+      ]
+    },
+    {
+      "id": "F03",
+      "version": "0.6.10j",
+      "title": "Predatory Fishing & Bait",
+      "changes": [
+        "Finn’s A Bigger Catch quest unlocks fish bait after First Craft.",
+        "Select an eligible caught fish as bait; one is used per accepted cast.",
+        "Four large bait-exclusive predators added, for 33 fish species in total; harder fights and journal hints."
+      ]
+    },
+    {
+      "id": "QOL-02",
+      "version": "0.6.10i",
+      "title": "Navigation, Charles & Cage Corrections",
+      "changes": [
+        "Travel from Finn’s shop to Home or Willow Lake using the map.",
+        "Charles moved closer to the fishing position on the pier.",
+        "Cage collection and deployment require the fishing spot; HUD stays in the same position while fishing."
+      ]
+    },
+    {
+      "id": "F02",
+      "version": "0.6.10h",
+      "title": "Dynamic Fish Ecology",
+      "changes": [
+        "Eleven new species, including Raincallers (29 total).",
+        "Dawn, dusk, night, weather and fishing-school conditions.",
+        "Three fishing-school types and Field Journal habitat and time clues."
+      ]
+    },
+    {
+      "id": "F01",
+      "version": "0.6.10g",
+      "title": "Dynamic Boat Fishing Spots",
+      "changes": [
+        "Four temporary, randomly positioned boat fishing schools with ripple rings and minimap markers.",
+        "Boat casts require a school; three accepted casts per spot, with expiry and respawn.",
+        "Exclusive lake fish and protected active fishing encounters."
+      ]
+    },
+    {
+      "id": "G05",
+      "version": "0.6.10f",
+      "title": "Crafting & Equipment Upgrades",
+      "changes": [
+        "Finn’s One Man’s Trash and First Craft quests, shop recycling, Angler’s Gloves blueprint and Hands slot.",
+        "Precision crafting and upgrade minigame with partial material loss on failure.",
+        "Independent rod and outfit upgrades up to +3."
+      ]
+    },
+    {
+      "id": "QOL-01",
+      "version": "0.6.10e",
+      "title": "Interaction & Navigation",
+      "changes": [
+        "Home exit opens the world map instead of auto-traveling to the pier.",
+        "Deploy all and Collect all cage controls, including while fishing.",
+        "Verified Finn’s existing Sell all junk action."
+      ]
+    },
+    {
+      "id": "UI-001",
+      "version": "0.6.10d",
+      "title": "Animated Playtest Launcher",
+      "changes": [
+        "New rustic launcher, full illustration, responsive layout and dynamic release notes.",
+        "Subtle water, reflections, mist, light, smoke and particles; reduced-motion support.",
+        "Launcher revision only; game version remains v0.6.10d."
+      ]
+    },
+    {
+      "id": "R01",
+      "version": "0.6.10d",
+      "title": "Architecture & AI Development Standard",
+      "changes": [
+        "Extracted modular game, UI, data, balancing and assets from the existing build.",
+        "Reproducible build and developer documentation; no gameplay changes."
+      ]
+    },
+    {
+      "id": "G04",
+      "version": "0.6.10d",
+      "title": "Recycling, Materials & Blueprints",
+      "changes": [
+        "Home recycling workbench, raw material pouch and permanent Repair Kit blueprint.",
+        "Back up saves before downgrading: older builds do not preserve crafting progress."
+      ]
+    },
+    {
+      "id": "ARCHIVE",
+      "version": "0.6.10c",
+      "title": "Archived previous build",
+      "changes": [
+        "Original previous build preserved. Exact patch contents were not supplied; no inferred release notes."
+      ]
+    },
+    {
+      "id": "G01–G03",
+      "version": null,
+      "title": "Earlier development milestones",
+      "changes": [
+        "G01: Character Stats & Angler Rank.",
+        "G02: Junk & Fish Escape.",
+        "G03: Cinematic Parry.",
+        "Exact versions and complete patch notes for these earlier milestones are unavailable."
+      ]
+    }
+  ]
 }

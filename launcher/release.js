@@ -12,6 +12,7 @@
   function initRelease({ doc = document, pageLocation = window.location, fetchRelease = window.fetch.bind(window) } = {}) {
     const version = doc.getElementById('version'), status = doc.getElementById('status'), play = doc.getElementById('play'), notes = doc.getElementById('notes'), check = doc.getElementById('check'), heading = doc.getElementById('notesHeading'), indicator = doc.getElementById('releaseIndicator');
     let current = null, checking = false;
+    const history = root.initHistory ? root.initHistory(doc) : null;
     function disablePlay() { play.removeAttribute('href'); play.setAttribute('aria-disabled','true'); play.tabIndex = -1; }
     async function checkRelease() {
       if (checking) return;
@@ -29,10 +30,12 @@
         current = data.version;
         play.href = href; play.setAttribute('aria-disabled','false'); play.tabIndex = 0;
         indicator.dataset.state = 'ready';
+        if (history) history.update(data);
       } catch (e) {
         status.textContent = pageLocation.protocol === 'file:' ? 'Upload this launcher and its game files to a web host first.' : 'Could not check the release. Please retry.';
         version.textContent = 'Release unavailable'; notes.textContent = ''; heading.hidden = true;
         indicator.dataset.state = 'error';
+        if (history) history.unavailable();
       } finally { checking = false; check.disabled = false; }
     }
     check.addEventListener('click', checkRelease);

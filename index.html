@@ -8,6 +8,7 @@
   <link rel="preload" as="image" href="./launcher/assets/willow-morning.webp">
   <link rel="stylesheet" href="./launcher/styles.css">
   <script defer src="./launcher/config.js"></script>
+  <script defer src="./launcher/history.js"></script>
   <script defer src="./launcher/release.js"></script>
   <script defer src="./launcher/effects/water.js"></script>
   <script defer src="./launcher/effects/reflections.js"></script>
@@ -43,9 +44,18 @@
     <section class="patch reveal" aria-labelledby="notesHeading">
       <h2 id="notesHeading" hidden>What's new <span>Latest Patch Notes</span></h2>
       <p id="notes"></p>
+      <button id="historyOpen" class="history-link" type="button" disabled><span aria-hidden="true">☷</span> View patch history <span aria-hidden="true">→</span></button>
     </section>
     <footer class="reveal"><p>Updates are checked on launch or on request. No installation. An update does not interrupt an existing game session.</p><p>Progress is saved in this browser across hosted versions. Export a backup before changing devices or browsers.</p></footer>
     <noscript><p class="noscript">JavaScript is required to check the latest release and start the game.</p></noscript>
   </main>
+  <dialog id="historyDialog" aria-labelledby="historyTitle">
+    <header class="history-header"><div><p class="history-kicker">BEYOND THE PIER · DEVELOPMENT LOG</p><h2 id="historyTitle">Patch history</h2></div><button id="historyClose" class="button secondary" type="button">Back <span aria-hidden="true">×</span></button></header>
+    <p class="history-intro">Explore previous updates. This archive is for reading, not switching game versions.</p>
+    <label class="history-search-label" for="historySearch">Search patches</label>
+    <input id="historySearch" type="search" placeholder="Version, phase or feature…" autocomplete="off">
+    <div class="history-grid"><nav id="historyList" aria-label="Patch releases"></nav><article id="historyDetail" aria-live="polite"></article></div>
+    <p id="historyCount" role="status" class="history-count"></p>
+  </dialog>
 </body>
 </html>
