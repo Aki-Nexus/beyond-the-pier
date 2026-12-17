@@ -1,5 +1,5 @@
 {
-  "version": "0.6.10e",
-  "file": "game-0.6.10e.html",
-  "notes": "QOL-01: Exit home to the world map; deploy stored cages and collect ready cages directly from the cage HUD, even while fishing. Existing cage rules and save compatibility retained. Finn already supports selling all junk. Export backups before downgrading to pre-G04 builds."
+  "version": "0.6.10i",
+  "file": "game-0.6.10i.html",
+  "notes": "QOL-02: Travel directly from Finn’s shop via the world map, find Charles closer to the fishing pier, and deploy or collect cages only at the marked fishing spot. The cage controls stay in the same position while exploring and fishing. Back up saves before downgrading: builds before F02 cannot read new species."
 }
