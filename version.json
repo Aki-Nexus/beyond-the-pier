@@ -1,8 +1,19 @@
 {
-  "version": "0.6.10l",
-  "file": "game-0.6.10l.html",
-  "notes": "UI-002: Browse the complete documented patch history from the launcher. Save and return to the main menu from the in-game settings to check for updates. No gameplay or balance changes.",
+  "version": "0.6.10m",
+  "file": "game-0.6.10m.html",
+  "notes": "G06: Discover Megu at a glowing lake ripple, awaken the fairy statue, craft a remedy and unlock repeatable Twin Catch enchantment trades.",
   "history": [
+    {
+      "id": "G06",
+      "version": "0.6.10m",
+      "title": "Megu, Fairy Statue & Questline",
+      "changes": [
+        "Guaranteed one-time Megu meeting at a blue ripple after First Craft and Angler Rank 3.",
+        "Old pier statue activates; A Forgotten Remedy grants a permanent potion blueprint. Craft it with the existing precision minigame and deliver it to Megu.",
+        "After completion, visit the statue to trade trout for Twin Catch on the equipped rod. Existing random fairy offers and upgrades remain independent."
+      ],
+      "summary": "G06: Discover Megu at a glowing lake ripple, awaken the fairy statue, craft a remedy and unlock repeatable Twin Catch enchantment trades."
+    },
     {
       "id": "UI-002",
       "version": "0.6.10l",
@@ -12,8 +23,7 @@
         "Save & return to main menu from game settings. Saving must succeed before leaving; active encounters and pending activities are protected.",
         "No gameplay, balance or save-schema changes.",
         "Launcher hotfix: cache-safe asset URLs and a clearly visible patch-history button; an unavailable archive now explains how to retry."
-      ],
-      "summary": "UI-002: Browse the complete documented patch history from the launcher. Save and return to the main menu from the in-game settings to check for updates. No gameplay or balance changes."
+      ]
     },
     {
       "id": "STAT-01",
