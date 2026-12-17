@@ -1,8 +1,20 @@
 {
-  "version": "0.6.10n",
-  "file": "game-0.6.10n.html",
-  "notes": "R02: high-resolution world rendering (960 × 540), native 64 × 64 Megu and Charles sprites at unchanged world size, corrected cat ground anchor and fairy depth sorting. No gameplay or save changes.",
+  "version": "0.6.10o",
+  "file": "game-0.6.10o.html",
+  "notes": "QOL-03: no sleeping at full stamina, regional Willow Lake journal, Finn service tabs, Charles faces the fishing pier, and Megu’s rescue story and statue summoning.",
   "history": [
+    {
+      "id": "QOL-03",
+      "version": "0.6.10o",
+      "title": "Pier, Journal & Fairy Refinements",
+      "changes": [
+        "Sleeping is blocked at full stamina without spending time or Hunger.",
+        "The Field Journal is grouped by region, starting with Willow Lake; existing catches and records are retained.",
+        "Old Finn has Shop, Recycling & Crafting, and Upgrades tabs. Charles faces toward the fishing point.",
+        "Megu is rescued from the lake, recovers at the pier and is summoned with blue light at the statue after the remedy quest. Existing rod enchantments remain intact."
+      ],
+      "summary": "QOL-03: no sleeping at full stamina, regional Willow Lake journal, Finn service tabs, Charles faces the fishing pier, and Megu’s rescue story and statue summoning."
+    },
     {
       "id": "R02",
       "version": "0.6.10n",
@@ -11,8 +23,7 @@
         "The logical 480 × 270 camera now renders at 960 × 540 by default, preserving the original field of view and interaction geometry.",
         "Megu and Charles retain their full 64 × 64 source pixels at their existing 32 × 32 logical size. Charles is aligned to the ground; Megu uses the shared depth-sorted world entity path.",
         "Scaled lighting, water/encounter buffers and optional Phaser bridge. Existing terrain art, controls, gameplay and save format retained."
-      ],
-      "summary": "R02: high-resolution world rendering (960 × 540), native 64 × 64 Megu and Charles sprites at unchanged world size, corrected cat ground anchor and fairy depth sorting. No gameplay or save changes."
+      ]
     },
     {
       "id": "G06-ART1",
