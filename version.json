@@ -1,5 +1,5 @@
 {
-  "version": "0.6.10d",
-  "file": "game-0.6.10d.html",
-  "notes": "G04: home recycling workbench, raw material pouch and permanent repair kit blueprint. Export backups before downgrading: older builds do not preserve crafting progress."
+  "version": "0.6.10e",
+  "file": "game-0.6.10e.html",
+  "notes": "QOL-01: Exit home to the world map; deploy stored cages and collect ready cages directly from the cage HUD, even while fishing. Existing cage rules and save compatibility retained. Finn already supports selling all junk. Export backups before downgrading to pre-G04 builds."
 }
