@@ -1,8 +1,29 @@
 {
-  "version": "0.6.10m",
-  "file": "game-0.6.10m.html",
-  "notes": "G06: Discover Megu at a glowing lake ripple, awaken the fairy statue, craft a remedy and unlock repeatable Twin Catch enchantment trades.",
+  "version": "0.6.10n",
+  "file": "game-0.6.10n.html",
+  "notes": "R02: high-resolution world rendering (960 × 540), native 64 × 64 Megu and Charles sprites at unchanged world size, corrected cat ground anchor and fairy depth sorting. No gameplay or save changes.",
   "history": [
+    {
+      "id": "R02",
+      "version": "0.6.10n",
+      "title": "High-Resolution World Rendering",
+      "changes": [
+        "The logical 480 × 270 camera now renders at 960 × 540 by default, preserving the original field of view and interaction geometry.",
+        "Megu and Charles retain their full 64 × 64 source pixels at their existing 32 × 32 logical size. Charles is aligned to the ground; Megu uses the shared depth-sorted world entity path.",
+        "Scaled lighting, water/encounter buffers and optional Phaser bridge. Existing terrain art, controls, gameplay and save format retained."
+      ],
+      "summary": "R02: high-resolution world rendering (960 × 540), native 64 × 64 Megu and Charles sprites at unchanged world size, corrected cat ground anchor and fairy depth sorting. No gameplay or save changes."
+    },
+    {
+      "id": "G06-ART1",
+      "version": "0.6.10m1",
+      "title": "Megu Sprite Update",
+      "changes": [
+        "Replaced Megu’s provisional artwork with the supplied transparent 64 × 64 full-body pixel-art sprite.",
+        "One shared sprite is used for the statue, story dialogue, Fish Mania offer icon and fairy trade.",
+        "Quest, enchantment, balance and save schema unchanged."
+      ]
+    },
     {
       "id": "G06",
       "version": "0.6.10m",
@@ -11,8 +32,7 @@
         "Guaranteed one-time Megu meeting at a blue ripple after First Craft and Angler Rank 3.",
         "Old pier statue activates; A Forgotten Remedy grants a permanent potion blueprint. Craft it with the existing precision minigame and deliver it to Megu.",
         "After completion, visit the statue to trade trout for Twin Catch on the equipped rod. Existing random fairy offers and upgrades remain independent."
-      ],
-      "summary": "G06: Discover Megu at a glowing lake ripple, awaken the fairy statue, craft a remedy and unlock repeatable Twin Catch enchantment trades."
+      ]
     },
     {
       "id": "UI-002",
