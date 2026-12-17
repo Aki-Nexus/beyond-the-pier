@@ -1,5 +1,5 @@
 {
-  "version": "0.6.9d",
-  "file": "game-0.6.9d.html",
-  "notes": "P07: walkable Old Finn tackle shop, separate door transition and interior; explicit quest Skip text button."
+  "version": "0.6.9e",
+  "file": "game-0.6.9e.html",
+  "notes": "P08: native-pixel meadow terrain, modular dock, vegetation and layered lake animation."
 }
