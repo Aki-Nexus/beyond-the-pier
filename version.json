@@ -10,7 +10,8 @@
       "changes": [
         "Browse and search documented releases in the launcher, with newest first.",
         "Save & return to main menu from game settings. Saving must succeed before leaving; active encounters and pending activities are protected.",
-        "No gameplay, balance or save-schema changes."
+        "No gameplay, balance or save-schema changes.",
+        "Launcher hotfix: cache-safe asset URLs and a clearly visible patch-history button; an unavailable archive now explains how to retry."
       ],
       "summary": "UI-002: Browse the complete documented patch history from the launcher. Save and return to the main menu from the in-game settings to check for updates. No gameplay or balance changes."
     },

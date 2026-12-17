@@ -5,9 +5,17 @@
   root.initHistory=function(doc){
     const open=doc.getElementById('historyOpen'), dialog=doc.getElementById('historyDialog');
     const search=doc.getElementById('historySearch'), list=doc.getElementById('historyList'), detail=doc.getElementById('historyDetail'), count=doc.getElementById('historyCount');
-    let entries=[], selected=null;
+    const label=doc.getElementById('historyOpenLabel'), intro=doc.getElementById('historyIntro');
+    const description=intro.textContent;
+    let entries=[], selected=null, unavailableReason='Patch history is loading. Try Check for updates again.';
     function make(tag,text,cls){const node=doc.createElement(tag);if(text)node.textContent=text;if(cls)node.className=cls;return node;}
     function render(){
+      search.disabled=!entries.length;
+      intro.textContent=entries.length?description:unavailableReason;
+      if(!entries.length){
+        list.replaceChildren();detail.replaceChildren(make('p','No patch entries are available. Close this window and use Check for updates. If the problem persists, reload the launcher.'));
+        count.textContent='Patch history unavailable';return;
+      }
       const query=search.value.trim().toLowerCase();
       const matches=entries.filter(e=>[e.id,e.version,e.title,e.summary,...e.changes].join(' ').toLowerCase().includes(query));
       if(!matches.some(e=>e.id===selected))selected=matches[0]?.id??null;
@@ -27,13 +35,13 @@
       }else detail.append(make('p','No matching patches. Try another search.'));
       count.textContent=`${matches.length} of ${entries.length} documented entries`;
     }
-    function unavailable(){entries=[];selected=null;open.disabled=true;if(dialog.open)dialog.close();}
+    function unavailable(reason='The release server did not provide a valid patch history.'){entries=[];selected=null;unavailableReason=reason;open.disabled=false;label.textContent='View patch history';render();}
     function update(data){
       const valid=e=>e&&typeof e.id==='string'&&e.id&&typeof e.title==='string'&&e.title&&(e.version===null||typeof e.version==='string')&&Array.isArray(e.changes)&&e.changes.every(x=>typeof x==='string');
       if(!Array.isArray(data.history)||!data.history.length||data.history[0]?.version!==data.version||!data.history.every(valid)||new Set(data.history.map(e=>e.id)).size!==data.history.length){unavailable();return;}
-      entries=data.history.map((e,i)=>({...e,summary:i===0&&typeof data.notes==='string'?data.notes:''}));open.disabled=false;selected=entries[0].id;search.value='';render();
+      entries=data.history.map((e,i)=>({...e,summary:i===0&&typeof data.notes==='string'?data.notes:''}));open.disabled=false;label.textContent='View patch history';selected=entries[0].id;search.value='';render();
     }
-    open.addEventListener('click',()=>{if(!entries.length)return;search.value='';selected=entries[0].id;render();dialog.showModal();search.focus();});
+    open.addEventListener('click',()=>{if(dialog.open)return;search.value='';selected=entries[0]?.id??null;render();dialog.showModal();(entries.length?search:doc.getElementById('historyClose')).focus();});
     doc.getElementById('historyClose').addEventListener('click',()=>dialog.close());
     dialog.addEventListener('close',()=>{if(!open.disabled)open.focus();});
     dialog.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();dialog.close();}});

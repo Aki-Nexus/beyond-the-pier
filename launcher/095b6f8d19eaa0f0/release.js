@@ -12,7 +12,16 @@
   function initRelease({ doc = document, pageLocation = window.location, fetchRelease = window.fetch.bind(window) } = {}) {
     const version = doc.getElementById('version'), status = doc.getElementById('status'), play = doc.getElementById('play'), notes = doc.getElementById('notes'), check = doc.getElementById('check'), heading = doc.getElementById('notesHeading'), indicator = doc.getElementById('releaseIndicator');
     let current = null, checking = false;
-    const history = root.initHistory ? root.initHistory(doc) : null;
+    let history=null;
+    try { if(root.initHistory)history=root.initHistory(doc); } catch(e) { console.warn('Patch history could not initialize.',e); }
+    if(!history){
+      const label=doc.getElementById('historyOpenLabel');
+      if(label)label.textContent='Patch history unavailable — reload page';
+    }
+    function updateHistory(data){
+      if(!history)return;
+      try{history.update(data);}catch(e){console.warn('Patch history could not render.',e);history.unavailable();}
+    }
     function disablePlay() { play.removeAttribute('href'); play.setAttribute('aria-disabled','true'); play.tabIndex = -1; }
     async function checkRelease() {
       if (checking) return;
@@ -30,12 +39,12 @@
         current = data.version;
         play.href = href; play.setAttribute('aria-disabled','false'); play.tabIndex = 0;
         indicator.dataset.state = 'ready';
-        if (history) history.update(data);
+        updateHistory(data);
       } catch (e) {
         status.textContent = pageLocation.protocol === 'file:' ? 'Upload this launcher and its game files to a web host first.' : 'Could not check the release. Please retry.';
         version.textContent = 'Release unavailable'; notes.textContent = ''; heading.hidden = true;
         indicator.dataset.state = 'error';
-        if (history) history.unavailable();
+        if (history) history.unavailable('The release could not be loaded. Check your connection and try again.');
       } finally { checking = false; check.disabled = false; }
     }
     check.addEventListener('click', checkRelease);
