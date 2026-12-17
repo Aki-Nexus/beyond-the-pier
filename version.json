@@ -1,8 +1,19 @@
 {
-  "version": "0.6.10o",
-  "file": "game-0.6.10o.html",
-  "notes": "QOL-03: no sleeping at full stamina, regional Willow Lake journal, Finn service tabs, Charles faces the fishing pier, and Megu’s rescue story and statue summoning.",
+  "version": "0.6.10p",
+  "file": "game-0.6.10p.html",
+  "notes": "R03: pop-out game window, fullscreen and fit-window modes, selectable render resolution up to 4K UHD. Native Megu and Charles sprite detail retained; gameplay unchanged.",
   "history": [
+    {
+      "id": "R03",
+      "version": "0.6.10p",
+      "title": "Display & 4K Rendering",
+      "changes": [
+        "Display settings offer integer render resolutions from 480 × 270 to 3840 × 2160, with 960 × 540 retained as default.",
+        "Fit-window and fullscreen display; save and move the active game to a separate resizable browser window.",
+        "Megu and Charles use original 64 × 64 art at 2× or higher; logical camera, collision and gameplay remain unchanged."
+      ],
+      "summary": "R03: pop-out game window, fullscreen and fit-window modes, selectable render resolution up to 4K UHD. Native Megu and Charles sprite detail retained; gameplay unchanged."
+    },
     {
       "id": "QOL-03",
       "version": "0.6.10o",
@@ -12,8 +23,7 @@
         "The Field Journal is grouped by region, starting with Willow Lake; existing catches and records are retained.",
         "Old Finn has Shop, Recycling & Crafting, and Upgrades tabs. Charles faces toward the fishing point.",
         "Megu is rescued from the lake, recovers at the pier and is summoned with blue light at the statue after the remedy quest. Existing rod enchantments remain intact."
-      ],
-      "summary": "QOL-03: no sleeping at full stamina, regional Willow Lake journal, Finn service tabs, Charles faces the fishing pier, and Megu’s rescue story and statue summoning."
+      ]
     },
     {
       "id": "R02",
