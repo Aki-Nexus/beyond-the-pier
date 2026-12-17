@@ -1,5 +1,5 @@
 {
-  "version": "0.6.9e",
-  "file": "game-0.6.9e.html",
-  "notes": "P08: native-pixel meadow terrain, modular dock, vegetation and layered lake animation."
+  "version": "0.6.10c",
+  "file": "game-0.6.10c.html",
+  "notes": "G03: in-world fish leap, slow-motion camera and rarity-scaled parry challenges and short stun windows. Export a save before switching back to pre-G02 versions."
 }
