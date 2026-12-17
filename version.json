@@ -1,5 +1,5 @@
 {
-  "version": "0.6.10c",
-  "file": "game-0.6.10c.html",
-  "notes": "G03: in-world fish leap, slow-motion camera and rarity-scaled parry challenges and short stun windows. Export a save before switching back to pre-G02 versions."
+  "version": "0.6.10d",
+  "file": "game-0.6.10d.html",
+  "notes": "G04: home recycling workbench, raw material pouch and permanent repair kit blueprint. Export backups before downgrading: older builds do not preserve crafting progress."
 }
