@@ -1,5 +1,5 @@
 {
-  "version": "0.6.10i",
-  "file": "game-0.6.10i.html",
-  "notes": "QOL-02: Travel directly from Finn’s shop via the world map, find Charles closer to the fishing pier, and deploy or collect cages only at the marked fishing spot. The cage controls stay in the same position while exploring and fishing. Back up saves before downgrading: builds before F02 cannot read new species."
+  "version": "0.6.10j",
+  "file": "game-0.6.10j.html",
+  "notes": "F03: Finn teaches fish bait in A Bigger Catch. Choose a caught fish in your backpack to target four large, challenging predator species at the pier and boat schools. One bait fish is consumed per accepted cast. Check the journal for conditions. Back up saves before downgrading."
 }
